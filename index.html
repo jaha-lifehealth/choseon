@@ -5,6 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="조선선인 자하생식원 — 자연의 원리로 살피는 맞춤형 체질생식. 육기 기원류와 건강식품, 자하생식원의 밥상, 생명과건강 스마트스토어.">
 <title>조선선인 자하생식원</title>
+<link rel="icon" type="image/png" sizes="180x180" href="favicon.png">
+<link rel="apple-touch-icon" href="favicon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="조선선인 자하생식원">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://jaha-lifehealth.github.io/choseon/">
+<meta property="og:title" content="조선선인 자하생식원 — 자연의 원리로 살피는 맞춤형 체질생식">
+<meta property="og:description" content="현미와 잡곡, 제철 채소, 그리고 체질. 한 사람의 결에 맞춘 매일의 밥상을 함께 세웁니다.">
+<meta property="og:image" content="https://jaha-lifehealth.github.io/choseon/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="조선선인 로고 — 달과 구름, 물결 위를 걷는 선인과 붓글씨 조선선인, 붉은 인장">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="조선선인 자하생식원 — 자연의 원리로 살피는 맞춤형 체질생식">
+<meta name="twitter:description" content="현미와 잡곡, 제철 채소, 그리고 체질. 한 사람의 결에 맞춘 매일의 밥상을 함께 세웁니다.">
+<meta name="twitter:image" content="https://jaha-lifehealth.github.io/choseon/og-image.jpg">
 <style>
 /* ------------------------------------------------------------------
    조선선인 자하생식원 — 숲과 녹차
@@ -171,11 +187,20 @@ h1,h2,h3{ font-family:var(--serif); font-weight:600; letter-spacing:-.01em; }
   white-space:nowrap;
 }
 
-.brand-leaf{
-  width:22px;
-  height:22px;
+.brand-mark{
+  display:inline-flex;
   flex:none;
-  color:var(--tea);
+  height:30px;
+}
+
+.brand-mark img{
+  display:block;
+  height:100%;
+  width:auto;
+}
+
+@media (min-width:860px){
+  .brand-mark{ height:36px; }
 }
 
 .head-nav{ display:none; }
@@ -232,11 +257,8 @@ h1,h2,h3{ font-family:var(--serif); font-weight:600; letter-spacing:-.01em; }
   color:var(--brand);
 }
 
-.hero .brand .glyph{
-  width:20px;
-  height:20px;
-  flex:none;
-  color:var(--tea);
+.hero .brand .brand-mark{
+  height:26px;
 }
 
 .hero .tagline{
@@ -511,6 +533,30 @@ h2{
   font-size:1.05rem;
   letter-spacing:.04em;
   color:#DCC48F;
+}
+
+/* ---------- brand plaque — 인사말 위 한지 액자 풀 로고 ---------- */
+
+.brand-plaque{
+  position:relative;
+  width:min(600px, 100%);
+  margin:0 auto clamp(28px, 4vw, 46px);
+  padding:clamp(9px, 1.4vw, 14px);
+  border-radius:18px;
+  background:linear-gradient(155deg, #FBF7EA 0%, #EFE8D3 100%);
+  border:1px solid rgba(226,203,150,.6);
+  box-shadow:
+    0 40px 74px -36px rgba(0,0,0,.8),
+    0 14px 28px -22px rgba(0,0,0,.55),
+    inset 0 1px 0 rgba(255,255,255,.85);
+}
+
+.brand-plaque img{
+  display:block;
+  width:100%;
+  height:auto;
+  border-radius:10px;
+  box-shadow:0 0 0 1px rgba(150,120,62,.42), 0 12px 26px -20px rgba(60,45,15,.6);
 }
 
 /* ---------- 육기 ---------- */
@@ -1044,6 +1090,16 @@ h2{
 
 .foot-left{ max-width:52ch; }
 
+.foot-mark{
+  margin:0 0 18px;
+}
+
+.foot-mark img{
+  display:block;
+  height:46px;
+  width:auto;
+}
+
 @media (prefers-reduced-motion: reduce){
   *{ transition:none !important; }
   html{ scroll-behavior:auto; }
@@ -1118,7 +1174,10 @@ h2{
 <header class="site-head">
   <div class="wrap head-inner">
     <a class="brand-link" href="#top" aria-label="조선선인 자하생식원 — 맨 위로">
-      <svg class="brand-leaf" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-leaf"/></svg>
+      <picture class="brand-mark">
+        <source media="(prefers-color-scheme: dark)" srcset="logo-mark-light.png">
+        <img src="logo-mark.png" width="640" height="496" alt="">
+      </picture>
       <span>조선선인 자하생식원</span>
     </a>
     <nav class="head-nav" aria-label="페이지 안내">
@@ -1138,7 +1197,10 @@ h2{
     <div class="hero-grid">
       <div class="hero-text">
         <p class="brand">
-          <svg class="glyph" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-leaf"/></svg>
+          <picture class="brand-mark">
+            <source media="(prefers-color-scheme: dark)" srcset="logo-mark-light.png">
+            <img src="logo-mark.png" width="640" height="496" alt="">
+          </picture>
           조선선인 자하생식원
         </p>
         <p class="tagline">자연의 원리로 살피는 맞춤형 체질생식</p>
@@ -1196,6 +1258,10 @@ h2{
 
   <section class="letter-band" aria-labelledby="letter-title">
     <div class="wrap">
+      <figure class="brand-plaque">
+        <img src="logo-full.jpg" width="900" height="720" loading="lazy"
+             alt="조선선인 로고 — 달과 구름, 물결 위를 걷는 선인, 붓글씨 조선선인과 붉은 인장 朝鮮仙人">
+      </figure>
       <div class="letter">
         <h2 id="letter-title">인사말</h2>
         <p>조선선인 자하생식원은 ‘자연의 원리’를 바탕으로 맞춤형 체질생식 상담을 합니다. 같은 곡물이라도 사람마다 받아들이는 결이 다르고, 지금의 식생활과 생활 리듬에 따라 필요한 것도 달라진다고 봅니다.</p>
@@ -1508,6 +1574,9 @@ h2{
 <footer class="foot dark-surface">
   <div class="wrap foot-inner">
     <div class="foot-left">
+      <p class="foot-mark">
+        <img src="logo-mark-light.png" width="640" height="496" alt="조선선인 로고 그림 심볼">
+      </p>
       <p class="big">나에게 딱맞는 맞춤형 체질생식 상담 <span class="nowrap">ㅡ 010-2636-9738</span></p>
       <p class="small"><strong>조선선인 자하생식원 · 생명과건강</strong><br>상담 전화 010-2636-9738</p>
       <p class="legal">이 페이지에 소개한 제품은 식품이며, 질병의 예방이나 치료를 위한 의약품이 아닙니다. 드시는 양과 방법은 체질 상담에서 안내드립니다.</p>
